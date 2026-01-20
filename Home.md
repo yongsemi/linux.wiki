@@ -10,7 +10,7 @@ a little step moving windows to linux!
 6. Raspberry Pi 3B
 7. Raspberry Pi Zero
 8. Computestick (32bit)
-9. Chromebook3 (limited storage)
+9. Chromebook3 (limited storage) <-- Linux mint
 10. HP Elitebook (no battery)
 11. Intel i7 
 12. Redmibook 
