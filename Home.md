@@ -1,6 +1,7 @@
 Welcome to the linux wiki!
 
-a little step moving windows to linux!
+small steps moving from windows to linux!
+*file/cloud server
 
 1. iMac with Zorin <-- iMac replacement
 2. Macbook Pro with Zorin (120G) -> linux programming and bitcoin node analysis
