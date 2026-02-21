@@ -6,7 +6,7 @@ small steps moving from windows to linux!
 1. iMac with Zorin <-- iMac replacement
 2. Macbook Pro with Zorin (120G) -> linux programming and bitcoin node analysis
 3. NUC with Ubuntu server (50G) <- media/web server with pinhole and openWRT 
-4. Raspberry Pi 4 with Ubuntu server <-- personal webhosting and mobile phone backup
+4. Raspberry Pi 4 with Resbian server <-- personal webhosting and mobile phone backup
 5. Raspberry Pi CM4: <- music server 
 6. Raspberry Pi A+ <-- Retro Pie or Recalbox
 9. Computestick (32bit bootloader) <-- whatever linux
@@ -17,9 +17,9 @@ small steps moving from windows to linux!
 14. Thinkpad x220i <-- maybe win11
 15. mac mini -> Ubuntu server/NAS with all external hard drive
 16. macbook air -> mac ecosystem/work backup
-17. Asus Desktop
+17. 
 
 17. orange pi one (USB*2) -> camera monitor
-18. orange nano pi (USB*3) -> Gaming
+18. orange nano pi (USB*3) -> Gaming?
 
 
